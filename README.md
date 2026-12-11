@@ -1,6 +1,6 @@
 # Amazon Clone (HTML & CSS)
 
-A front-end user interface clone of the Amazon shopping website built using **HTML5** and **CSS3** to practice layout design, styling, and page structure[span_4](start_span)[span_4](end_span).
+A front-end user interface clone of the Amazon shopping website built using **HTML5** and **CSS3** to practice layout design, styling, and page structure.
 
 > **Note:** This project was created for learning and portfolio purposes as a front-end UI clone and is not affiliated with Amazon.
 
